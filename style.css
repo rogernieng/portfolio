@@ -18,7 +18,7 @@ html {
 }
 
 body {
-	font-family: 'Quicksand', serif;
+	font-family: 'Poppins', sans-serif;
 	line-height: 1.6;
 }
 
@@ -51,7 +51,8 @@ body {
 }
 
 .username {
-	font-family: 'Marck Script', serif;
+	font-family: 'Poppins', sans-serif;
+	font-weight: 600;
 	font-size: 60px;
 	word-wrap: break-word;
 }
@@ -200,4 +201,61 @@ a {
 	.motto {
 		font-size: 1.6rem;
 	}
+}
+
+/* ============================
+   TOP BAR
+   ============================ */
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 5%; border-top: 1px solid #e2e2e2; font-family: 'Poppins', sans-serif; }
+.topbar a, .topbar a:hover { color: #141b22; text-decoration: none; }
+.topbar a:hover { color: #4477e8; }
+.topbar .topbar-name { font-size: 1.8rem; font-weight: 600; }
+.topbar-links { display: flex; align-items: center; gap: 36px; font-size: 1.35rem; }
+.topbar .topbar-resume { border: 2px solid #4477e8; border-radius: 10px; padding: 0 16px; }
+@media (max-width: 480px) {
+	.topbar .topbar-name { font-size: 1.4rem; }
+	.topbar-links { gap: 18px; font-size: 1rem; }
+}
+
+/* ============================
+   HOME PAGE LAYOUT
+   ============================ */
+.home-section { margin-bottom: 40px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.project-grid .featured-project { margin: 0; display: flex; flex-direction: column; }
+.project-grid .badge { align-self: flex-start; }
+.project-grid .featured-project img { height: 260px; object-fit: cover; margin: auto 0 0; }
+@media (max-width: 600px) {
+	.project-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================
+   PROJECT CARDS
+   ============================ */
+#projects { text-align: center; margin-bottom: 24px; }
+.pcard { display: flex; flex-direction: column; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,.1); }
+.pcard img { width: 100%; height: 230px; object-fit: cover; }
+.pcard-body { display: flex; flex-direction: column; flex: 1; padding: 18px; }
+.pcard h3 { font-size: 1.25rem; font-weight: 600; }
+.ptags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.ptags li { background: #eaf0fd; color: #2f5fc4; border-radius: 20px; padding: 2px 12px; font-size: .8rem; }
+.read-more, .read-more:hover { margin-top: auto; color: #4477e8; font-weight: 600; }
+
+/* ============================
+   INTRO + SECTION HEADINGS
+   ============================ */
+.hero { padding: 60px 0 80px; }
+.hero-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 20px; }
+.hero-title h1 { font-size: 3.4rem; font-weight: 600; margin: 0; }
+.hero-title a { color: #1c1d1f; font-size: 1.4rem; }
+.headline { font-size: 1.25rem; margin: 8px 0 14px; }
+.intro { max-width: 720px; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.hero-buttons a, .hero-buttons a:hover { border: 2px solid #4477e8; border-radius: 5px; padding: 6px 12px; color: #4477e8; text-decoration: none; }
+.hero-buttons a:hover { background: #4477e8; color: #fff; }
+.home-section h2 { font-size: 2.6rem; font-weight: 700; margin-bottom: 24px; }
+@media (max-width: 480px) {
+	.hero { padding: 30px 0 50px; }
+	.hero-title h1 { font-size: 2.4rem; }
+	.home-section h2 { font-size: 2rem; }
 }
