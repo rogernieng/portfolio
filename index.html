@@ -39,21 +39,86 @@
             margin-bottom: 10px;
         }
     </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600,700">
 </head>
 
 <body>
-    <div class="container">
-        <div class="header">
-            <h1 class="username">Roger Ni</h1>
+    <nav class="topbar">
+        <a class="topbar-name" href="index.html">Roger Ni</a>
+        <div class="topbar-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#projects">Projects</a>
+            <a class="topbar-resume" href="assets/resume.pdf">Resume</a>
         </div>
-        <hr class="line">
-        <div class="row">
-            <div class="col-md-6">
-                <h2>About me</h2>
-                <p>H! I'm a third-year Mechanical Engineering student at University of California, San Diego (UCSD).  I'm particularly interested and done projects related to robotics, avionics, and rocketry. I'm currently looking for internship opportunities for mechanical engineering or manufacturing. I love meeting new people and learning new things, feel free to message me via email or linkedin, I'm willing to talk about anything!</p>
-        
+    </nav>
+    <div class="container">
+        <section class="hero">
+            <div class="hero-title">
+                <h1>I'm Roger</h1>
+                <a href="https://www.linkedin.com/in/rogernieng" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/rogernieng/Engineering-portfolio" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:wrogerni@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="headline">Mechanical Engineering student at UC San Diego</p>
+            <p class="intro">I'm a third-year Mechanical Engineering student at University of California, San Diego (UCSD).  I'm particularly interested in, and have done projects related to, robotics, avionics, and rocketry. I'm currently looking for internship opportunities for mechanical engineering or manufacturing. I love meeting new people and learning new things, feel free to message me via email or linkedin, I'm willing to talk about anything!</p>
+            <div class="hero-buttons">
+                <a href="#projects"><i class="fas fa-pencil-alt"></i> Projects</a>
+                <a href="#contact"><i class="fas fa-envelope"></i> Contact Me</a>
+            </div>
+        </section>
 
-                <h2>Contact & Social Media</h2>
+        <section class="home-section">
+            <h2 id="projects">Projects</h2>
+            <div class="project-grid">
+                <article class="pcard">
+                    <img src="images/rocket2.jpg" alt="H284ST-15A High Power Rocket">
+                    <div class="pcard-body">
+                        <h3>H284ST-15A High Power Rocket</h3>
+                        <ul class="ptags"><li>Rocketry</li><li>NAR Level 1</li></ul>
+                        <p>High power rocket for my Level 1 NAR HPR certification.</p>
+                        <a class="read-more" href="projects/rocket2.html">Read more &rarr;</a>
+                    </div>
+                </article>
+                <article class="pcard">
+                    <img src="images/p4home.jpg" alt="Phoenix Control Ground Station">
+                    <div class="pcard-body">
+                        <h3>Phoenix Control Ground Station</h3>
+                        <ul class="ptags"><li>ESP32</li><li>Avionics</li><li>Laser cutting</li></ul>
+                        <p>RPL PHX hardware avionics: a control board that sends switch signals to solenoids.</p>
+                        <a class="read-more" href="projects/Hardware1.html">Read more &rarr;</a>
+                    </div>
+                </article>
+                <article class="pcard">
+                    <img src="images/project1mainpic.jpg" alt="G-Class Motor Model Rocket">
+                    <div class="pcard-body">
+                        <h3>G-Class Motor Model Rocket</h3>
+                        <ul class="ptags"><li>Rocketry</li><li>RPL</li></ul>
+                        <p>Model rocket with a G-class motor, built for RPL Project Daedalus.</p>
+                        <a class="read-more" href="projects/project1.html">Read more &rarr;</a>
+                    </div>
+                </article>
+                <article class="pcard">
+                    <img src="images/robot.jpg" alt="RC Robot">
+                    <div class="pcard-body">
+                        <h3>RC Robot</h3>
+                        <ul class="ptags"><li>Robotics</li><li>MAE3</li></ul>
+                        <p>Remote-controlled robot from the MAE3 individual team project.</p>
+                        <a class="read-more" href="projects/project2.html">Read more &rarr;</a>
+                    </div>
+                </article>
+                <article class="pcard">
+                    <img src="images/clock.jpg" alt="Pendulum Clock">
+                    <div class="pcard-body">
+                        <h3>Pendulum Clock</h3>
+                        <ul class="ptags"><li>MAE3</li></ul>
+                        <p>MAE3 individual course project.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-section">
+            <h2 id="contact">Contact & Social Media</h2>
                 <p>
                     <i class="fas fa-envelope"></i>
                         <strong>Email: </strong>wrogerni@gmail.com
@@ -64,50 +129,8 @@
                         <i class="fab fa-github-square"></i>
                         <strong>Github: </strong><a href="https://github.com/rogernieng/Engineering-portfolio" target="_blank">Engineering-portfolio</a>
                 </p>
-            </div>
-            <div class="col-md-6">
-                <h2>Projects</h2>
-                <div class="featured-project">
-                    <span class="badge badge-dark">Project 5</span>
-                    <h4><a href="projects/rocket2.html">H284ST-15A High Power Rocket</a></h4>
-                    <p>Level 1 NAR HPR certification</p>
-                    <img src="images/rocket2.jpg" alt="L1 certification rocket">
-                </div>
-                  
-            <div class="featured-project">
-                    <span class="badge badge-dark">Project 4</span>
-                    <h4><a href="projects/Hardware1.html">Pheonix Control Ground Station</a></h4>
-                    <p>RPL - PHX Hardware Avionics</p>
-                    <img src="images/p4home.jpg" alt="RPL - PHX Hardware Cold Flow project">
-                </div>
-                
-                <div class="featured-project">
-                    <span class="badge badge-dark">Project 3</span>
-                    <h4><a href="projects/project1.html">G-Class Motor Model Rocket</a></h4>
-                    <p>RPL - Project Daedulus</p>
-                    <img src="images/project1mainpic.jpg" alt="G-Class motor model rocket">
-                </div>
-
-
-                <div class="featured-project">
-                    <span class="badge badge-dark">Project 2</span>
-                    <h4><a href="projects/project2.html">RC robot</a></h4>
-                    <p>MAE3 Individual Team Project</p>
-                    <img src="images/robot.jpg" alt="Remote-controlled robot">
-                    
-                </div>
-                <div class="featured-project">
-                    <span class="badge badge-dark">Project 1</span>
-                    <h4>Pendulum Clock</h4>
-                    <p>MAE3 Individual Course Project</p>
-                    <img src="images/clock.jpg" alt="Pendulum clock">
-                </div>
-
-            </div>
-        </div>
+        </section>
     </div>
 </body>
-
-</html>
 
 </html>
